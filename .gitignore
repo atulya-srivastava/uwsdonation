@@ -11,6 +11,10 @@ node_modules
 dist
 dist-ssr
 *.local
+.env
+donations.json
+donations.db
+donations.db-journal
 
 # Editor directories and files
 .vscode/*
